@@ -1,8 +1,22 @@
 # News Scraping
 
+**Live demo:** https://ataturhan21.github.io/News-Scraping/ (a recorded offline run)
+
+Each claim and its proof: [What is proven](docs/what-is-proven.md).
+
 A research notebook for collecting Turkish news search results, extracting article text, and exporting tabular datasets. The implemented source is Hürriyet; selectors and URL construction are specific to that site.
 
 **[Open the notebook](News%20Scraping.ipynb)** · **[Browse saved outputs](outputs/)**
+
+## Start with 1 command
+
+```bash
+git clone https://github.com/ataturhan21/News-Scraping.git
+cd News-Scraping
+./start.sh
+```
+
+It needs only [uv](https://docs.astral.sh/uv/getting-started/installation/). It builds a search link, reads 3 made-up sample pages and counts the saved articles, without contacting the news site.
 
 ## Workflow
 
@@ -23,7 +37,7 @@ Start Jupyter from the repository root and open `News Scraping.ipynb`. In **Cons
 - `MAIN_CATEGORY`: the Hürriyet category.
 - Generated CSV and XLSX paths: keep separate run outputs when changing the parameters.
 
-The committed example searches 2016 records. It is a reproducible configuration example, not a claim that the current website returns the same records.
+The committed example searches 2016 records. It is a configuration example, not a claim that the current website returns the same records.
 
 ## Environment and execution
 
